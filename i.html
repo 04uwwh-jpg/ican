@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Big Bro, The Real Fighter</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- Menghubungkan ke file style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="welcome-overlay">
+        <h1>A Little Note Before You Go, ABANG</h1>
+        <p>Pause bentar, pasang earphones kalau ada, lalu klik tombol di bawah ini ya.</p>
+        <button class="btn-open" onclick="bukaSurat()">Open Message</button>
+    </div>
+
+    <audio id="voice-note" preload="auto">
+        <source src="u.ogg" type="audio/ogg">
+        Browser kamu tidak mendukung pemutar audio.
+    </audio>
+
+    <div class="container">
+        <header>
+            <span class="subtitle">Before You Chase Your Dreams</span>
+            <h1>Fly High, ABANG.<br>We Are Always Proud of You.</h1>
+        </header>
+
+        <div class="audio-box">
+            <div class="audio-info">
+                <h3>Voice Note From Me</h3>
+                <p id="audio-status">Now playing... dengerin sambil baca ya, abang.</p>
+            </div>
+            <button class="btn-play" id="play-pause-btn" onclick="toggleAudio()" title="Play / Pause Audio">
+                <svg id="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                </svg>
+                <svg id="icon-play" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+                    <path d="M8 5v14l11-7z"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="gallery">
+            <div class="photo-card">
+                <img src="c.jpeg" alt="Kenangan 1">
+                <p class="photo-caption">Day one vibes sebelum semuanya dimulai ini pertama kali aku notice ican sampe aku stalk ig abang xixixi😁.</p>
+            </div>
+            <div class="photo-card">
+                <img src="b.jpeg" alt="Kenangan 2">
+                <p class="photo-caption">poto ican aku crop soal ndk ada poto ican digaleri wawa selain ini hihi lucu tapi😍.</p>
+            </div>
+            <div class="photo-card">
+                <img src="a.jpeg" alt="Kenangan 3">
+                <p class="photo-caption">ini pas kita bisa ngobrol lama dan saling kenal lebih dmn kita tau bbrp plot twist jadi keinget deh pas pulang bareng selesai jadi pj wawa bakal kangen sii.</p>
+            </div>
+        </div>
+
+        <main class="letter-card">
+            <p>abang😽👋,</p>
+
+            <p>Jujur, wawa gk bisa banget ngomong  kayak gini langsung di depan abang karena kita sama-sama tahu betapa <i>awkward</i>-nya momen <i>heart-to-heart</i> kayak gini atau karena mungkin pas ketemu gk sempet. Tapi sebelum Abang beneran berangkat buat ngejar apa yang selama ini diperjuangin, aku pengen Abang baca dan simpen ini baik-baik.</p>
+
+            <p>wawa tau seberapa keras <i>effort</i> Abang selama ini atsekk sebenrnya wawa ndk tau si gmn abang jalani hari2 abang karena kita baru saling kenal tapi ihsan udah wawa anggep abang wawa ndk papa ya ya dan ini bbrp kalimat yg wawa susun buat abang nanti biar abang tetap semangat "Lelah yang sering Abang tutupin di balik senyum, <i>late-night thoughts</i> pas mikirin masa depan, sampai tanggung jawab besar yang Abang bawa sendiri tanpa pernah ngeluh sedikit pun".</p>
+
+            <p>Bentar lagi kita bakal kepisah jarak.bakal kangen si tapi its okay wawa disini selalu ada buat ican kita ini sahabat kan,tenang kapanpun abang butuh adek,adek bakal selalu ada buat abang,sedih sihh pas wawa tau abang ke bali <i>but <span class="highlight">my pride for you is way bigger than my sadness.</span></i></p>
+
+            <p>Di tempat baru nanti, dunia mungkin nggak selalu ramah. Bakal ada hari-hari di mana Abang ngerasa <i>overwhelmed</i>, capek banget, atau bahkan sempet ragu sama langkah sendiri. Kalau hari itu dateng, tolong inget satu hal: <span class="highlight">you are never truly alone.</span> Ada doa-doa dari wawa dan temen2 abang juga keluarga yang nggak pernah putus nyebut nama ihsan, berharap setiap langkahmu selalu dilindungin dan dimudahin.</p>
+
+            <p>Please take care of yourself, abang. Jangan telat makan,inget kewajibanya juga jangan sampai lupa sama yg diatas okei, jangan dipaksain kalau emang butuh istirahat. <i>It’s totally okay to feel tired</i>, tapi jangan pernah nyerah sama mimpi yang udah Abang bangun sejauh ini pasti gk mudah kan buat sampai dititk ini.</p>
+
+            <p>Kejar cita-citamu sampai dapet, abang. Buktikan ke dunia seberapa hebatnya Abang. Dan kalau suatu saat dunia kerasa terlalu berisik atau terlalu berat, inget bahwa <span class="highlight">this home will always be your safe space</span>—pintu rumah(wawa) ini selalu kebuka lebar buat kepulanganmu, entah pas Abang bawa kabar kemenangan, atau pas Abang cuma butuh tempat buat istirahat sejenak, sebenrnya wawa mau kasi abang sesuatu tapi sepertinya tidak bisa karena ndk ada waktu atau apa jadi wawa buat web kecil2an buat abang baca yaa plcc jangan lupain wawa okei wawa juga temen ican kan,sebenrnya masi banyak sii yg wawa mau tulis takutnya ican capek bacanya jadi sampe sini aja yaa inget istirahat yg cukup jangan sampe sakit yaa sampai bertemu diwaktu yg tepat ihsan.</p>
+
+            <p>Good luck on your new chapter, Bang. My prayers are always with you.</p>
+
+            <div class="signature">
+                <p>Always proud of you,</p>
+                <h4>dari adek abang yg imup dan lucu</h4>
+            </div>
+        </main>
+
+        <footer>
+            Made specially for the best big brother • Always in our prayers
+        </footer>
+    </div>
+
+    <!-- Menghubungkan ke file script.js -->
+    <script src="script.js"></script>
+</body>
+</html>
